@@ -57,7 +57,7 @@
     if (r || sb) html += '<section class="sec"><h2>학생 만족도</h2>' + (r ? ratingBodyHTML(r) : "") + sb + "</section>";
     /* 학부모·교사 별점은 시트에 열이 생긴 뒤에만(parent가 있을 때) 보인다. 응답 0이면 학생 쪽처럼 "아직 응답이 없어요" */
     var pr = r && r.parent;
-    var pb = surveyBtnHTML(SURVEY_P, "학부모·교사 만족도 남기기", "로그인 없이 응답");
+    var pb = surveyBtnHTML(SURVEY_P, "학부모·교사 만족도 남기기", "");
     if (pr || pb) html += '<section class="sec"><h2>학부모·교사 만족도</h2>' + (pr ? ratingBodyHTML(pr) : "") + pb + "</section>";
     return html;
   }
