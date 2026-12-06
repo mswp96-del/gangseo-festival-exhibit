@@ -1,0 +1,187 @@
+(function () {
+  "use strict";
+  var C = window.EXHIBIT_CONFIG || {};
+  var $ = function (s) { return document.querySelector(s); };
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  var programs = [];
+  var grade = 0;
+  var listScroll = 0;
+
+  $("#k-school").textContent = C.SCHOOL || "";
+  $("#k-fest").textContent = C.FESTIVAL || "";
+  $("#k-date").textContent = C.FESTIVAL_DATE || "";
+  $("#h-title").textContent = C.TITLE || "";
+  $("#h-intro").textContent = C.INTRO || "";
+  $("#f-school").textContent = (C.SCHOOL || "") + " 진로교육 · " + (C.FESTIVAL || "");
+
+  function gradeText(g) {
+    if (!g.length) return "";
+    if (g.length === 3) return "전학년";
+    return g.join("·") + "학년";
+  }
+
+  function thumbHTML(p) {
+    var img = p.photos[0]
+      ? '<img src="' + esc(p.photos[0].url) + '" alt="" loading="lazy" onerror="this.remove()">'
+      : "";
+    var pc = p.photos.length > 1 ? '<span class="pc">사진 ' + p.photos.length + "</span>" : "";
+    return '<div class="thumb"><span class="ic" aria-hidden="true">' + esc(p.icon) + "</span>" + img + pc + "</div>";
+  }
+
+  function renderList() {
+    var shown = programs.filter(function (p) { return !grade || p.grades.indexOf(grade) >= 0; });
+    $("#count").textContent = (grade ? grade + "학년 대상 " : "모두 ") + shown.length + "개 프로그램" +
+      (grade ? " · 대상 학년이 정해지지 않은 프로그램은 ‘전체’에서 볼 수 있어요" : "");
+    $("#list").innerHTML = shown.map(function (p) {
+      var gt = gradeText(p.grades);
+      return '<li><button class="card c-' + p.color + '" data-id="' + esc(p.id) + '">' + thumbHTML(p) +
+        '<div class="cbody"><span class="date">' + esc(p.dateText) + "</span>" +
+        '<span class="ctitle">' + esc(p.title) + "</span>" +
+        '<span class="meta">' + (gt ? '<span class="tag">' + gt + "</span>" : "") +
+        (p.org ? "<span>" + esc(p.org) + "</span>" : "") + "</span></div></button></li>";
+    }).join("");
+    document.querySelectorAll(".chip").forEach(function (b) {
+      b.setAttribute("aria-pressed", String(+b.dataset.g === grade));
+    });
+  }
+
+  function renderDetail(p) {
+    var i = programs.indexOf(p);
+    var prev = programs[i - 1], next = programs[i + 1];
+    var gt = gradeText(p.grades);
+    var gallery = p.photos.length
+      ? '<div class="gallery">' + p.photos.map(function (ph, k) {
+          return '<figure><button data-k="' + k + '" aria-label="사진 ' + (k + 1) + ' 크게 보기"><img src="' + esc(ph.url) +
+            '" alt="' + esc(ph.caption || p.title + " 활동 사진 " + (k + 1)) + '" loading="lazy"></button>' +
+            (ph.caption ? "<figcaption>" + esc(ph.caption) + "</figcaption>" : "") + "</figure>";
+        }).join("") + "</div>"
+      : '<div class="empty"><span class="ic" aria-hidden="true">' + esc(p.icon) + "</span><span>활동 사진을 준비하고 있어요.</span></div>";
+    var quotes = p.quotes.length
+      ? '<ul class="quotes">' + p.quotes.map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("") + "</ul>"
+      : '<div class="empty"><span class="ic" aria-hidden="true">💬</span><span>학생 소감을 모으고 있어요.</span></div>';
+
+    var el = $("#detail");
+    el.className = "c-" + p.color;
+    el.innerHTML =
+      '<button class="back" id="back">← 전체 프로그램</button>' +
+      '<header class="hero"><span class="ic" aria-hidden="true">' + esc(p.icon) + "</span>" +
+      "<h1>" + esc(p.title) + "</h1>" +
+      '<div class="meta"><span><b>' + esc(p.dateText) + "</b></span>" +
+      (p.org ? "<span>" + esc(p.org) + "</span>" : "") +
+      "<span>대상 " + (gt || "추후 안내") + "</span></div></header>" +
+      '<section class="sec"><h2>프로그램 소개</h2><p class="desc">' +
+      esc(p.description || "프로그램 소개 글을 준비하고 있어요.") + "</p></section>" +
+      '<section class="sec"><h2>활동 사진</h2>' + gallery + "</section>" +
+      '<section class="sec"><h2>학생 소감</h2>' + quotes + "</section>" +
+      '<nav class="pager" aria-label="다른 프로그램">' +
+      (prev ? '<button data-id="' + esc(prev.id) + '"><small>‹ 이전 프로그램</small><span>' + esc(prev.title) + "</span></button>" : "<span></span>") +
+      (next ? '<button class="nx" data-id="' + esc(next.id) + '"><small>다음 프로그램 ›</small><span>' + esc(next.title) + "</span></button>" : "<span></span>") +
+      "</nav>";
+    $("#back").onclick = function () {
+      var d = history.state && history.state.depth;
+      if (d > 0) history.go(-d);
+      else go(null, true);
+    };
+    el.querySelectorAll(".pager button").forEach(function (b) {
+      b.onclick = function () { go(b.dataset.id, false, true); };
+    });
+    el.querySelectorAll(".gallery button").forEach(function (b) {
+      b.onclick = function () { openLB(p, +b.dataset.k); };
+    });
+    el.querySelectorAll(".gallery img").forEach(function (img) {
+      img.onerror = function () { var f = img.closest("figure"); if (f) f.remove(); };
+    });
+    document.title = p.title + " · " + (C.FESTIVAL || "신연제");
+  }
+
+  function currentId() {
+    var q = new URLSearchParams(location.search).get("p");
+    if (q) return q;
+    var h = decodeURIComponent(location.hash.replace(/^#/, ""));
+    return h || null;
+  }
+
+  function show() {
+    var id = currentId();
+    var p = id && programs.filter(function (x) { return x.id === id; })[0];
+    if (p) {
+      $("#home").hidden = true;
+      $("#detail").hidden = false;
+      renderDetail(p);
+      window.scrollTo(0, 0);
+    } else {
+      $("#detail").hidden = true;
+      $("#home").hidden = false;
+      document.title = (C.FESTIVAL || "신연제") + " 진로 전시";
+      renderList();
+      if (id) {
+        $("#count").textContent = "찾는 프로그램이 없어 전체 목록을 보여 드려요. " + $("#count").textContent;
+      }
+      window.scrollTo(0, listScroll);
+    }
+  }
+
+  function go(id, replace, fromList) {
+    if (id && !$("#home").hidden) listScroll = window.scrollY;
+    var url = location.pathname + (id ? "?p=" + encodeURIComponent(id) : "");
+    var onHome = !$("#home").hidden;
+    var depth = !id ? 0 : onHome ? 1 : ((history.state && history.state.depth) || 0) + (fromList ? 1 : 0);
+    var st = { p: id, depth: depth };
+    if (replace) history.replaceState(st, "", url); else history.pushState(st, "", url);
+    show();
+  }
+
+  document.querySelectorAll(".chip").forEach(function (b) {
+    b.onclick = function () { grade = +b.dataset.g; renderList(); };
+  });
+  $("#list").addEventListener("click", function (e) {
+    var b = e.target.closest(".card");
+    if (b) go(b.dataset.id, false, true);
+  });
+  window.addEventListener("popstate", show);
+
+  /* 사진 크게 보기 */
+  var lbP = null, lbK = 0;
+  function openLB(p, k) { lbP = p; lbK = k; $("#lb").hidden = false; document.body.style.overflow = "hidden"; drawLB(); $("#lb-x").focus(); }
+  function closeLB() { $("#lb").hidden = true; document.body.style.overflow = ""; }
+  function drawLB() {
+    var ph = lbP.photos[lbK];
+    $("#lb-img").src = ph.url;
+    $("#lb-img").alt = ph.caption || lbP.title;
+    $("#lb-cap").textContent = ph.caption || "";
+    $("#lb-n").textContent = (lbK + 1) + " / " + lbP.photos.length;
+    $("#lb-prev").disabled = lbK === 0;
+    $("#lb-next").disabled = lbK === lbP.photos.length - 1;
+  }
+  $("#lb-x").onclick = closeLB;
+  $("#lb-prev").onclick = function () { if (lbK > 0) { lbK--; drawLB(); } };
+  $("#lb-next").onclick = function () { if (lbK < lbP.photos.length - 1) { lbK++; drawLB(); } };
+  $("#lb").addEventListener("click", function (e) { if (e.target.classList.contains("stage")) closeLB(); });
+  document.addEventListener("keydown", function (e) {
+    if ($("#lb").hidden) return;
+    if (e.key === "Escape") closeLB();
+    if (e.key === "ArrowLeft") $("#lb-prev").click();
+    if (e.key === "ArrowRight") $("#lb-next").click();
+  });
+  var tx = null;
+  $("#lb").addEventListener("touchstart", function (e) { tx = e.touches[0].clientX; }, { passive: true });
+  $("#lb").addEventListener("touchend", function (e) {
+    if (tx == null) return;
+    var dx = e.changedTouches[0].clientX - tx; tx = null;
+    if (dx > 50) $("#lb-prev").click(); else if (dx < -50) $("#lb-next").click();
+  });
+
+  window.loadPrograms().then(function (list) {
+    programs = list;
+    history.replaceState({ p: currentId(), depth: 0 }, "", location.href);
+    show();
+  }).catch(function (err) {
+    $("#count").innerHTML = '<span class="notice" style="display:block">프로그램 정보를 불러오지 못했어요. 잠시 후 다시 열어 주세요.<br><small>' +
+      esc(err.message) + "</small></span>";
+  });
+})();

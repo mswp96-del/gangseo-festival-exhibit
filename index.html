@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>신연제 진로 전시</title>
+<meta name="description" content="강서중학교 2026 신연제 진로·자기성장 프로그램 전시 안내">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div id="app">
+  <section id="home">
+    <header class="top">
+      <div class="kicker"><span id="k-school"></span><span class="dot"></span><span id="k-fest"></span><span class="dot"></span><span id="k-date"></span></div>
+      <h1 id="h-title"></h1>
+      <p class="intro" id="h-intro"></p>
+    </header>
+    <div class="filters" role="group" aria-label="학년 고르기">
+      <button class="chip" data-g="0" aria-pressed="true">전체</button>
+      <button class="chip" data-g="1" aria-pressed="false">1학년</button>
+      <button class="chip" data-g="2" aria-pressed="false">2학년</button>
+      <button class="chip" data-g="3" aria-pressed="false">3학년</button>
+    </div>
+    <p class="count" id="count" aria-live="polite">불러오는 중…</p>
+    <ul class="grid" id="list"></ul>
+  </section>
+
+  <article id="detail" hidden></article>
+
+  <footer>
+    <span id="f-school"></span>
+    <a href="print.html">QR 인쇄용 페이지</a>
+  </footer>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="사진 크게 보기">
+  <div class="bar"><span id="lb-n"></span><button class="x" id="lb-x" aria-label="닫기">×</button></div>
+  <div class="stage"><img id="lb-img" alt=""></div>
+  <div class="nav"><button id="lb-prev">‹ 이전</button><span class="cap" id="lb-cap"></span><button id="lb-next">다음 ›</button></div>
+</div>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
