@@ -32,6 +32,7 @@ button{font:inherit;color:inherit}
 .kicker{display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:13px;font-weight:600;color:var(--accent)}
 .kicker .dot{width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.5}
 h1{font-family:var(--f-display);font-size:clamp(26px,7vw,38px);line-height:1.25;margin:8px 0 10px;text-wrap:balance;letter-spacing:-.01em}
+.subtitle{font-family:var(--f-display);font-size:clamp(17px,4.6vw,21px);font-weight:700;color:var(--accent);margin:-4px 0 12px;letter-spacing:-.01em}
 .intro{color:var(--muted);margin:0;max-width:44em;text-wrap:pretty}
 
 /* 학년 필터 */

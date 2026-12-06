@@ -90,6 +90,7 @@
   $("#k-fest").textContent = C.FESTIVAL || "";
   $("#k-date").textContent = C.FESTIVAL_DATE || "";
   $("#h-title").textContent = C.TITLE || "";
+  if (C.SUBTITLE) { $("#h-sub").textContent = C.SUBTITLE; $("#h-sub").hidden = false; }
   $("#h-intro").textContent = C.INTRO || "";
   $("#f-school").textContent = (C.SCHOOL || "") + " 진로교육 · " + (C.FESTIVAL || "");
 
@@ -189,7 +190,7 @@
     } else {
       $("#detail").hidden = true;
       $("#home").hidden = false;
-      document.title = (C.FESTIVAL || "신연제") + " 진로 전시";
+      document.title = (C.TITLE || "신연제 전시") + " · " + (C.FESTIVAL || "신연제");
       renderList();
       if (id) {
         $("#count").textContent = "찾는 프로그램이 없어 전체 목록을 보여 드려요. " + $("#count").textContent;
