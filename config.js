@@ -22,6 +22,11 @@ window.EXHIBIT_CONFIG = {
           비워 두면("") 별점 표시를 끕니다. */
   RATINGS_CSV: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSS8nlJryYLdCmADAoXN6EvElrdqw4B0x06Vyd56XWu6Hu7sP5F0zqbh3olLiURu8yT8zf1FJEsGYe0/pub?gid=69613561&single=true&output=csv",
 
+  /* 2-2) "만족도 남기기" 버튼이 여는 설문 주소. 비워 두면("") 그 버튼을 숨깁니다.
+          학생용은 학교 구글 계정 로그인 필요, 학부모·교사용은 로그인 없이 응답. */
+  SURVEY_STUDENT_URL: "https://docs.google.com/forms/d/e/1FAIpQLSeA5qCQa1xV3bfyQRKjOCwru0DU6IkKKxPwIxPPFyWczJIB5Q/viewform",
+  SURVEY_PARENT_URL: "https://docs.google.com/forms/d/e/1FAIpQLSeNJeoTHhB3uWUFX-cDlVdo5uPs2H5KjRPCYzVRd0_ZsqcvbA/viewform",
+
   /* 3) 날짜를 '12/2'처럼 연도 없이 적었을 때 붙일 연도 */
   YEAR: 2026,
 

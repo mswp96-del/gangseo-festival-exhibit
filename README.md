@@ -117,6 +117,7 @@
   - 목록 카드: 학생 응답만 있으면 작게 `★ 4.3 (12)`. 학부모·교사 응답도 있으면 `학생 ★4.3 (12) · 학부모·교사 ★4.5 (3)` (휴대폰에서는 두 줄로 나뉠 수 있음).
 - 연결 방법: `programs.json` 의 각 프로그램 `survey` 값이 `별점평균` 탭의 `프로그램` 칸(=설문 선택지)과 같아야 합니다. 예: `"survey": "12/28 조향사 진로체험"`. 설문 선택지 이름을 바꾸면 여기도 똑같이 바꾸세요.
 - 별점을 끄려면 `config.js` 의 `RATINGS_CSV` 를 `""` 로 비웁니다. 시트를 못 불러와도 페이지는 그대로 열리고 별점만 안 보입니다.
+- **"만족도 남기기" 버튼**: 상세 화면의 두 만족도 섹션 아래(응답이 없어도 보임)와 첫 화면 소개 글 아래에 설문 버튼이 있고, 새 탭으로 열립니다. 주소는 `config.js` 의 `SURVEY_STUDENT_URL`(학생용), `SURVEY_PARENT_URL`(학부모·교사용)이며, `""` 로 비우면 그 버튼이 숨겨집니다.
 - `quotes` 칸은 예전 소감용으로 남아 있지만 화면에는 쓰지 않습니다.
 
 ---
@@ -169,7 +170,7 @@ JSON 편집이 번거로우면 구글 시트 표로 관리할 수 있습니다.
 |---|---|
 | `index.html`, `app.js`, `style.css` | 전시 안내 페이지 (목록, 학년 필터, 상세) |
 | `print.html` | QR 인쇄 페이지 (QR은 qrcode-generator 1.4.4로 브라우저에서 생성) |
-| `config.js` | 제목·소개 글, 데이터 위치(json/sheet), 별점 CSV 주소(RATINGS_CSV), 공개 주소 |
+| `config.js` | 제목·소개 글, 데이터 위치(json/sheet), 별점 CSV 주소(RATINGS_CSV), 설문 버튼 주소(SURVEY_STUDENT_URL·SURVEY_PARENT_URL), 공개 주소 |
 | `data.js` | JSON/CSV를 읽어 정리 (드라이브 링크 변환 포함) |
 | `data/programs.json` | 프로그램 내용 원본 |
 | `data/sheet-template.csv` | 구글 시트로 옮길 때 쓰는 표 |

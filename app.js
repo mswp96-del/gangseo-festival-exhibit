@@ -36,14 +36,40 @@
       : '<div class="empty"><span class="ic" aria-hidden="true">⭐</span><span>아직 응답이 없어요</span></div>';
   }
 
+  /* 설문 주소 (config.js). 비어 있으면 버튼을 숨긴다 */
+  var SURVEY_S = String(C.SURVEY_STUDENT_URL || "").trim();
+  var SURVEY_P = String(C.SURVEY_PARENT_URL || "").trim();
+
+  /* 상세 화면의 "만족도 남기기" 버튼 (새 탭) */
+  function surveyBtnHTML(url, label, note) {
+    if (!url) return "";
+    return '<a class="sbtn" href="' + esc(url) + '" target="_blank" rel="noopener">' +
+      '<span class="sb-ic" aria-hidden="true">✍️</span><span class="sb-tx"><b>' + label + "</b>" +
+      (note ? "<small>" + note + "</small>" : "") + '</span><span class="sb-go" aria-hidden="true">↗</span>' +
+      '<span class="sr">(새 탭에서 열림)</span></a>';
+  }
+
+  /* 섹션 = 제목 + 별점(받아 온 값이 있을 때) + 설문 버튼(주소가 있을 때). 둘 다 없으면 섹션을 안 그린다 */
   function ratingSecHTML(p) {
     var r = ratingOf(p);
-    if (!r) return "";
-    var html = '<section class="sec"><h2>학생 만족도</h2>' + ratingBodyHTML(r) + "</section>";
-    /* 학부모·교사: 시트에 열이 생긴 뒤에만(parent가 있을 때) 보인다. 응답 0이면 학생 쪽처럼 "아직 응답이 없어요" */
-    if (r.parent) html += '<section class="sec"><h2>학부모·교사 만족도</h2>' + ratingBodyHTML(r.parent) + "</section>";
+    var html = "";
+    var sb = surveyBtnHTML(SURVEY_S, "학생 만족도 남기기", "학교 구글 계정 로그인");
+    if (r || sb) html += '<section class="sec"><h2>학생 만족도</h2>' + (r ? ratingBodyHTML(r) : "") + sb + "</section>";
+    /* 학부모·교사 별점은 시트에 열이 생긴 뒤에만(parent가 있을 때) 보인다. 응답 0이면 학생 쪽처럼 "아직 응답이 없어요" */
+    var pr = r && r.parent;
+    var pb = surveyBtnHTML(SURVEY_P, "학부모·교사 만족도 남기기", "로그인 없이 응답");
+    if (pr || pb) html += '<section class="sec"><h2>학부모·교사 만족도</h2>' + (pr ? ratingBodyHTML(pr) : "") + pb + "</section>";
     return html;
   }
+
+  /* 목록 화면 소개 글 아래 작은 설문 버튼 */
+  (function () {
+    var box = $("#h-survey");
+    if (!box || (!SURVEY_S && !SURVEY_P)) return;
+    function a(url, t) { return url ? '<a class="hs" href="' + esc(url) + '" target="_blank" rel="noopener">' + t + ' <span aria-hidden="true">↗</span></a>' : ""; }
+    box.innerHTML = '<span class="hs-lb">✍️ 구경하고 만족도 남기기</span>' + a(SURVEY_S, "학생") + a(SURVEY_P, "학부모·교사");
+    box.hidden = false;
+  })();
 
   /* 목록 카드의 작은 별점. 학생만 있으면 예전처럼 "★ 4.3 (12)",
      학부모·교사 응답도 있으면 "학생 ★4.3 (12) · 학부모·교사 ★4.5 (3)" */
