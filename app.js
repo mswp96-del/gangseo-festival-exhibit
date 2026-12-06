@@ -190,7 +190,7 @@
     } else {
       $("#detail").hidden = true;
       $("#home").hidden = false;
-      document.title = (C.TITLE || "신연제 전시") + " · " + (C.FESTIVAL || "신연제");
+      document.title = (C.TITLE || "신연제 전시") + " · " + (C.SUBTITLE || C.FESTIVAL || "신연제");
       renderList();
       if (id) {
         $("#count").textContent = "찾는 프로그램이 없어 전체 목록을 보여 드려요. " + $("#count").textContent;
