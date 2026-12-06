@@ -9,7 +9,7 @@ window.EXHIBIT_CONFIG = {
   FESTIVAL: "2026 신연제",
   FESTIVAL_DATE: "2026. 12. 30.(수)",
   TITLE: "진로·자기성장 프로그램 전시",
-  INTRO: "2026학년도 학년말, 강서중 학생들이 참여한 진로·자기성장 프로그램의 활동과 결과물을 소개합니다. 카드를 누르면 사진과 학생 소감을 볼 수 있어요.",
+  INTRO: "2026학년도 학년말, 강서중 학생들이 참여한 진로·자기성장 프로그램의 활동과 결과물을 소개합니다. 카드를 누르면 활동 사진과 학생 만족도(별점)를 볼 수 있어요.",
 
   /* 2) 프로그램 내용을 어디서 읽을지 고릅니다.
         "json"  → 저장소의 data/programs.json 파일 (지금 쓰는 방식)
@@ -17,6 +17,10 @@ window.EXHIBIT_CONFIG = {
   DATA_SOURCE: "json",
   JSON_URL: "data/programs.json",
   SHEET_CSV_URL: "",
+
+  /* 2-1) 학생 만족도(별점 평균) CSV 주소: 설문 응답 시트의 '별점평균' 탭을 '웹에 게시'한 주소.
+          비워 두면("") 별점 표시를 끕니다. */
+  RATINGS_CSV: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSS8nlJryYLdCmADAoXN6EvElrdqw4B0x06Vyd56XWu6Hu7sP5F0zqbh3olLiURu8yT8zf1FJEsGYe0/pub?gid=69613561&single=true&output=csv",
 
   /* 3) 날짜를 '12/2'처럼 연도 없이 적었을 때 붙일 연도 */
   YEAR: 2026,

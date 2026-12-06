@@ -80,7 +80,8 @@
         color: color,
         description: String(p.description || "").trim(),
         photos: photos,
-        quotes: splitMulti(p.quotes || [])
+        quotes: splitMulti(p.quotes || []),
+        survey: String(p.survey || "").trim()
       });
     });
     out.sort(function (a, b) {
@@ -119,6 +120,7 @@
     "설명": "description", "소개": "description",
     "사진": "photos", "사진주소": "photos", "사진설명": "captions",
     "소감": "quotes", "학생소감": "quotes",
+    "설문": "survey", "설문프로그램": "survey",
     "숨김": "hidden"
   };
 
@@ -144,5 +146,37 @@
     });
   };
 
-  window.EXHIBIT_UTIL = { fmtDate: fmtDate };
+  /* 학생 만족도(별점 평균): config.js의 RATINGS_CSV(구글 시트 '웹에 게시' CSV)를 읽어
+     { 설문 프로그램 이름(정규화) : { avg, n } } 으로 돌려준다. 주소가 비었거나 실패하면 빈 객체. */
+  function ratingKey(s) {
+    return String(s == null ? "" : s).replace(/[‐-―−-]/g, "-").replace(/\s+/g, " ").trim().toLowerCase();
+  }
+
+  window.loadRatings = function () {
+    var url = String(C.RATINGS_CSV || "").trim();
+    if (!url) return Promise.resolve({});
+    url += (url.indexOf("?") >= 0 ? "&" : "?") + "t=" + Date.now();
+    return fetch(url, { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.text();
+    }).then(function (text) {
+      var rows = parseCSV(text);
+      var head = (rows[0] || []).map(function (h) { return String(h).replace(/\s+/g, ""); });
+      var iName = head.indexOf("프로그램"), iAvg = head.indexOf("평균"), iN = head.indexOf("응답수");
+      if (iName < 0) iName = 0;
+      if (iAvg < 0) iAvg = 1;
+      if (iN < 0) iN = 2;
+      var out = {};
+      rows.slice(1).forEach(function (r) {
+        var key = ratingKey(r[iName]);
+        if (!key) return;
+        var avg = parseFloat(String(r[iAvg] || "").replace(",", "."));
+        var n = parseInt(String(r[iN] || "").replace(/[^\d]/g, ""), 10) || 0;
+        out[key] = { avg: isFinite(avg) && n > 0 ? Math.max(0, Math.min(5, avg)) : null, n: n };
+      });
+      return out;
+    }).catch(function () { return {}; });
+  };
+
+  window.EXHIBIT_UTIL = { fmtDate: fmtDate, ratingKey: ratingKey };
 })();

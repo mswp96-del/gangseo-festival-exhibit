@@ -11,6 +11,33 @@
   var programs = [];
   var grade = 0;
   var listScroll = 0;
+  var ratings = null; /* 별점 평균. null이면 아직 못 받았거나 꺼짐/실패 → 화면에 표시 안 함 */
+
+  /* 이 프로그램의 별점 { avg, n } 또는 null(표시 안 함) */
+  function ratingOf(p) {
+    if (!ratings || !p.survey) return null;
+    return ratings[window.EXHIBIT_UTIL.ratingKey(p.survey)] || null;
+  }
+
+  function starsHTML(avg) {
+    var s = "";
+    for (var k = 0; k < 5; k++) {
+      var f = Math.max(0, Math.min(1, avg - k));
+      s += '<span class="st" style="--f:' + Math.round(f * 100) + '%">★</span>';
+    }
+    return '<span class="stars" aria-hidden="true">' + s + "</span>";
+  }
+
+  function ratingSecHTML(p) {
+    var r = ratingOf(p);
+    if (!r) return "";
+    var body = r.n > 0 && r.avg != null
+      ? '<div class="rating" role="img" aria-label="5점 만점에 ' + r.avg.toFixed(1) + "점, 응답 " + r.n + '명">' +
+        starsHTML(r.avg) + '<span class="score"><b>' + r.avg.toFixed(1) + "</b> / 5</span>" +
+        '<span class="resp">응답 ' + r.n + "명</span></div>"
+      : '<div class="empty"><span class="ic" aria-hidden="true">⭐</span><span>아직 응답이 없어요</span></div>';
+    return '<section class="sec"><h2>학생 만족도</h2>' + body + "</section>";
+  }
 
   $("#k-school").textContent = C.SCHOOL || "";
   $("#k-fest").textContent = C.FESTIVAL || "";
@@ -39,11 +66,15 @@
       (grade ? " · 대상 학년이 정해지지 않은 프로그램은 ‘전체’에서 볼 수 있어요" : "");
     $("#list").innerHTML = shown.map(function (p) {
       var gt = gradeText(p.grades);
+      var r = ratingOf(p);
+      var rt = r && r.n > 0 && r.avg != null
+        ? '<span class="crate" aria-label="만족도 ' + r.avg.toFixed(1) + "점, 응답 " + r.n + '명">★ ' + r.avg.toFixed(1) + " (" + r.n + ")</span>"
+        : "";
       return '<li><button class="card c-' + p.color + '" data-id="' + esc(p.id) + '">' + thumbHTML(p) +
         '<div class="cbody"><span class="date">' + esc(p.dateText) + "</span>" +
         '<span class="ctitle">' + esc(p.title) + "</span>" +
         '<span class="meta">' + (gt ? '<span class="tag">' + gt + "</span>" : "") +
-        (p.org ? "<span>" + esc(p.org) + "</span>" : "") + "</span></div></button></li>";
+        (p.org ? "<span>" + esc(p.org) + "</span>" : "") + rt + "</span></div></button></li>";
     }).join("");
     document.querySelectorAll(".chip").forEach(function (b) {
       b.setAttribute("aria-pressed", String(+b.dataset.g === grade));
@@ -61,9 +92,6 @@
             (ph.caption ? "<figcaption>" + esc(ph.caption) + "</figcaption>" : "") + "</figure>";
         }).join("") + "</div>"
       : '<div class="empty"><span class="ic" aria-hidden="true">' + esc(p.icon) + "</span><span>활동 사진을 준비하고 있어요.</span></div>";
-    var quotes = p.quotes.length
-      ? '<ul class="quotes">' + p.quotes.map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("") + "</ul>"
-      : '<div class="empty"><span class="ic" aria-hidden="true">💬</span><span>학생 소감을 모으고 있어요.</span></div>';
 
     var el = $("#detail");
     el.className = "c-" + p.color;
@@ -77,7 +105,7 @@
       '<section class="sec"><h2>프로그램 소개</h2><p class="desc">' +
       esc(p.description || "프로그램 소개 글을 준비하고 있어요.") + "</p></section>" +
       '<section class="sec"><h2>활동 사진</h2>' + gallery + "</section>" +
-      '<section class="sec"><h2>학생 소감</h2>' + quotes + "</section>" +
+      '<div id="rating-slot">' + ratingSecHTML(p) + "</div>" +
       '<nav class="pager" aria-label="다른 프로그램">' +
       (prev ? '<button data-id="' + esc(prev.id) + '"><small>‹ 이전 프로그램</small><span>' + esc(prev.title) + "</span></button>" : "<span></span>") +
       (next ? '<button class="nx" data-id="' + esc(next.id) + '"><small>다음 프로그램 ›</small><span>' + esc(next.title) + "</span></button>" : "<span></span>") +
@@ -176,10 +204,22 @@
     if (dx > 50) $("#lb-prev").click(); else if (dx < -50) $("#lb-next").click();
   });
 
+  /* 별점은 따로 받아 오고, 도착하면 지금 화면에만 끼워 넣는다 (실패하면 조용히 표시 안 함) */
+  var ratingsReq = window.loadRatings ? window.loadRatings() : Promise.resolve({});
+
   window.loadPrograms().then(function (list) {
     programs = list;
     history.replaceState({ p: currentId(), depth: 0 }, "", location.href);
     show();
+    ratingsReq.then(function (r) {
+      if (!r || !Object.keys(r).length) return;
+      ratings = r;
+      if (!$("#home").hidden) { renderList(); return; }
+      var id = currentId();
+      var p = programs.filter(function (x) { return x.id === id; })[0];
+      var slot = $("#rating-slot");
+      if (p && slot) slot.innerHTML = ratingSecHTML(p);
+    }).catch(function () {});
   }).catch(function (err) {
     $("#count").innerHTML = '<span class="notice" style="display:block">프로그램 정보를 불러오지 못했어요. 잠시 후 다시 열어 주세요.<br><small>' +
       esc(err.message) + "</small></span>";

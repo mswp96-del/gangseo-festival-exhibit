@@ -95,7 +95,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f-body);fo
     var per = +document.getElementById("per").value;
     var cards = programs.map(function (p) {
       return card({ kick: (C.FESTIVAL || "") + " 진로 전시", title: p.title, dt: p.dateText + (p.org ? " · " + p.org : ""),
-        icon: p.icon, url: base + "?p=" + encodeURIComponent(p.id), scan: "휴대폰 카메라로 비추면 사진과 소감을 볼 수 있어요" });
+        icon: p.icon, url: base + "?p=" + encodeURIComponent(p.id), scan: "휴대폰 카메라로 비추면 사진과 학생 만족도를 볼 수 있어요" });
     });
     var sheets = [];
     if (document.getElementById("withMain").checked) {
