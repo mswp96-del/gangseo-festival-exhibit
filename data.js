@@ -163,16 +163,23 @@
       var rows = parseCSV(text);
       var head = (rows[0] || []).map(function (h) { return String(h).replace(/\s+/g, ""); });
       var iName = head.indexOf("프로그램"), iAvg = head.indexOf("평균"), iN = head.indexOf("응답수");
+      /* 학부모·교사 설문 결과(D·E열). 게시 CSV가 늦게 갱신되어 열이 아직 없으면 -1 → parent: null(표시 안 함) */
+      var iPAvg = head.indexOf("학부모교사평균"), iPN = head.indexOf("학부모교사응답수");
       if (iName < 0) iName = 0;
       if (iAvg < 0) iAvg = 1;
       if (iN < 0) iN = 2;
+      function pair(r, ia, inn) {
+        var avg = parseFloat(String(r[ia] || "").replace(",", "."));
+        var n = parseInt(String(r[inn] || "").replace(/[^\d]/g, ""), 10) || 0;
+        return { avg: isFinite(avg) && n > 0 ? Math.max(0, Math.min(5, avg)) : null, n: n };
+      }
       var out = {};
       rows.slice(1).forEach(function (r) {
         var key = ratingKey(r[iName]);
         if (!key) return;
-        var avg = parseFloat(String(r[iAvg] || "").replace(",", "."));
-        var n = parseInt(String(r[iN] || "").replace(/[^\d]/g, ""), 10) || 0;
-        out[key] = { avg: isFinite(avg) && n > 0 ? Math.max(0, Math.min(5, avg)) : null, n: n };
+        var o = pair(r, iAvg, iN);
+        o.parent = iPAvg >= 0 && iPN >= 0 ? pair(r, iPAvg, iPN) : null;
+        out[key] = o;
       });
       return out;
     }).catch(function () { return {}; });

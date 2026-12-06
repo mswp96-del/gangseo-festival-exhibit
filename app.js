@@ -28,15 +28,36 @@
     return '<span class="stars" aria-hidden="true">' + s + "</span>";
   }
 
-  function ratingSecHTML(p) {
-    var r = ratingOf(p);
-    if (!r) return "";
-    var body = r.n > 0 && r.avg != null
+  function ratingBodyHTML(r) {
+    return r.n > 0 && r.avg != null
       ? '<div class="rating" role="img" aria-label="5점 만점에 ' + r.avg.toFixed(1) + "점, 응답 " + r.n + '명">' +
         starsHTML(r.avg) + '<span class="score"><b>' + r.avg.toFixed(1) + "</b> / 5</span>" +
         '<span class="resp">응답 ' + r.n + "명</span></div>"
       : '<div class="empty"><span class="ic" aria-hidden="true">⭐</span><span>아직 응답이 없어요</span></div>';
-    return '<section class="sec"><h2>학생 만족도</h2>' + body + "</section>";
+  }
+
+  function ratingSecHTML(p) {
+    var r = ratingOf(p);
+    if (!r) return "";
+    var html = '<section class="sec"><h2>학생 만족도</h2>' + ratingBodyHTML(r) + "</section>";
+    /* 학부모·교사: 시트에 열이 생긴 뒤에만(parent가 있을 때) 보인다. 응답 0이면 학생 쪽처럼 "아직 응답이 없어요" */
+    if (r.parent) html += '<section class="sec"><h2>학부모·교사 만족도</h2>' + ratingBodyHTML(r.parent) + "</section>";
+    return html;
+  }
+
+  /* 목록 카드의 작은 별점. 학생만 있으면 예전처럼 "★ 4.3 (12)",
+     학부모·교사 응답도 있으면 "학생 ★4.3 (12) · 학부모·교사 ★4.5 (3)" */
+  function cardRateHTML(r) {
+    if (!r) return "";
+    var hasS = r.n > 0 && r.avg != null;
+    var hasP = !!(r.parent && r.parent.n > 0 && r.parent.avg != null);
+    function one(label, x) {
+      return '<span class="crate" aria-label="' + (label || "학생") + " 만족도 " + x.avg.toFixed(1) + "점, 응답 " + x.n + '명">' +
+        (label ? '<span class="who">' + label + "</span> " : "") +
+        '<span class="sy">★</span>' + (label ? "" : " ") + x.avg.toFixed(1) + " (" + x.n + ")</span>";
+    }
+    if (!hasP) return hasS ? one("", r) : "";
+    return '<span class="crates">' + (hasS ? one("학생", r) : "") + one("학부모·교사", r.parent) + "</span>";
   }
 
   $("#k-school").textContent = C.SCHOOL || "";
@@ -66,10 +87,7 @@
       (grade ? " · 대상 학년이 정해지지 않은 프로그램은 ‘전체’에서 볼 수 있어요" : "");
     $("#list").innerHTML = shown.map(function (p) {
       var gt = gradeText(p.grades);
-      var r = ratingOf(p);
-      var rt = r && r.n > 0 && r.avg != null
-        ? '<span class="crate" aria-label="만족도 ' + r.avg.toFixed(1) + "점, 응답 " + r.n + '명">★ ' + r.avg.toFixed(1) + " (" + r.n + ")</span>"
-        : "";
+      var rt = cardRateHTML(ratingOf(p));
       return '<li><button class="card c-' + p.color + '" data-id="' + esc(p.id) + '">' + thumbHTML(p) +
         '<div class="cbody"><span class="date">' + esc(p.dateText) + "</span>" +
         '<span class="ctitle">' + esc(p.title) + "</span>" +
