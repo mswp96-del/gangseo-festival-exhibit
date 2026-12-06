@@ -9,7 +9,30 @@
       "icon": "🏛️",
       "color": "orange",
       "description": "디지털 새싹 프로그램으로 삼국시대 문화유산을 주제로 활동했습니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczM703sdoh8sLkHB4NiMoWpu4OuC1jFtZ34eLFV9LlPjiWFhI83N4IjPDuMtDhrO-S37mJOV6-u2h3hcsJ5dQBXSMhzYsaNCw4kWx8_Sn90UxC_B-lAX=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPxDoIVbvyIn-cBeT2cZWgWGsZPpdDGvX7Qy7LhgIXVDFIN9E2tpNm7KCRV4PGfr0f0l-vZ5cVet6eQ_fZr9xtNQoHbvPIpvATj9kSDrfc0kc2umsM5=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczP9FSKS-c8Oq9YD6jR-QDsPsIO3i1AV0a7dyky8vNpLAnkAK3YE2As71rFt4xReaVXjLNuCE5PlDJ3uKUk2k4ICZVcqO8GJH0rIEXeLiGFG79IdS1Tx=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPdu2itbPtGoZd_VfwQCOG1tZtd7_cyY0_pi9ttakMULSOTQg7eTDPuVE4Afs7Hp81Ugz0m142oqhgtrOy1k_XVvsLuUwfJD5woD74zADJhAXlBY8Pn=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNB0-2meGFOyBrO37PFGkwITMnPxjzSbhLrQNA86pacUzZaxDn09SXFGdSIPbsmw_J5-qm5szvJ3-TaV13gqqZPiP5s63_qGo3e4Q5EG0FXqSXXLuHA=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNrNNSSZGzRmVcgOEmno3IzlbBVXvq7vI8YVw37AQ9mGJ_Hv2EofB6PIrffr7HmE7qRTe-utLCaSYL1yQEixf41JGwp8YGDd_3nN75qAoL2rSdumf4O=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczP2O7_FSa4ZfzjVZDkGmuex0DVHtU5oBHdDm-yN8kCRLic7AiDQZvful-KpLi7gbm_iv-LOUwRXId3ua9Q3kpZGsBR92_Yaa4_imzdT6c9vPwLyZx-y=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNscH8i8nHtPnMaKEpmwicMjH8GZZn3yaL0jFEeNwjN3uBpgDoS9TXcDITv-CJTTFECI9YTGFxd5ruPky9SRDiZiBPNWlIPYa0sNOz_uK47yIgFBgOu=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPUBD_95H_qqAwNfysNrUfa3_66ks0g98xnNy6UJRYev0a9GgXi8g46p_087EU3aErv6nDTmWEkWEDhgHen7ReKv6GgTkbvW1a49Eo7-uBkaQtsj0-0=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPz2H6Ddwx_P0doxWlSMEzVSCQLJD3ol5v8fcLMY1qpgLdU4fKQ5A-C1x6ltYUGRXvPQdUmqr76B_q09oEaLZn-bQd1YuzRyK0noQZtxlASYWstzuVr=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPcNmdn71uyJcELWnM-DbbZbNIm3mPuJP1N4Xn2hxDielmdGbicmjkxFBz1r80NsUNaEcopiPbOsU3ZXNQ17DpMew_-RI5YGHlLb1OVpxVsc_FyHDlG=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczO4NFSs1vczl1YC53HHY5EWQKIOoCRmt-0hRNNLp_1XpY5rSIG1s9NIVlL1L7GjcuPpM5byNZxOuJ-3rvXvT-2Wr73ROPdzrudPvbcGewksfacHVt3u=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMbWrogkhishSsTJnM6K2uM6uOSrBw_XPZldMGGAsVp71NhKMSpRiaIiF99M6wpXJEAahCMu9dhrvfDWzQcL7Cx2AGVN8UNnwBE0Sp5ROxTWIK4zp0N=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNMr2g8sAVih3e097ruhSJglGQB2PMvMikyL0uzRBoM3FOLP11jtXN1m9_MshsnQzVrFHYYxcs8uA4LssRG0vJW-ZXq3RDxutiSiraR2fYNMyvDb4wV=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPn9O6arvheZF6wB9_iF-J7nQ4Tl-rvk1pHqWJB3uWwVwIsQ-Zqgy2ry8aaaJdhX7HBkb6JXIEUUUwU5LcBW_eeeskxR7xQVmZ-nxi_yjVp5OrAFLBn=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOCgohgkhCBApsgf8EcfkFakwdyn6WsO5wyBJYD9y2Wd_WjkiNirMtvrmpbkCrfODr9rqtnjWu_yWsUuJ9fstf107EXekTFmCZ9cgS_GGYP9I-hR5hU=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMefrdZLuBN8coIGvA4XTiAFaR5lpcMz6spsbw7LmeJTv4ZQT76uKoe8xPsfPw2NNgFfI0EewvlKPEOaCx6sAFd8hWT196K9rXWBgBH-8epL53LBRMD=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczO7gqhTDtkH09xvBfHyX22tmkVomjB0Xid2AxrGcNwW3wewhqIY4wrr1i5N5Y-LkLdLVmN2acGDRBP6ro-jZHDid664yFCloVOuhaz2jerdDRWd6v4G=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMi2G4aZuyKTt9omqIeW1_pr4cmuCqTPJGOirB_g-clR8UvTZSoLtvFgjvT9KV0xfOla4_0ZfcKmc1IMUiWA-0CT0sM1eanXQIW9CVHtw-Vs3-Dh55j=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczM5X0rLdGkvrzy0vGWtRTwt5qwH_3L6hQ1Ebf63VFe5qQPiB7-0KnBefNIDpEh2BVIicCJX-Cd3TzCurnxBlqdcDUyVK3kcel0_cbLij_5CuTSbOikB=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNMyDB-Uu9VXKDT2SVKM1Gr9V6ySh0wt0M0mp7oCZ0Mu-nO9u_QR7E3rwgj7eKso80tRZ4dSHGIbhuBYBWaDaOgUP7dhYthI_ue2oI-jipKacEx-jdH=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczM8BygHStYGHv9Q91sLL9dyKCURvUCxpPMz6YxU2SCNQamam29OttA6xMEeBly-5wrNUxuUwQ64ivhLCMKkIun3v8-1wJF_9b4oSrkiU4vG9uWRpMBt=w1600" }
+      ],
       "quotes": []
     },
     {
@@ -21,7 +44,12 @@
       "icon": "🎤",
       "color": "blue",
       "description": "진로와 진학을 주제로 한 특강입니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPDAD-sJ0LJiAoxv-3-yISnMg8u_aI2yWt18HRPX6Jy2tEbw8E3O1PZblD9xu4kL9x6PY0BL3GfADStk7kVLQ1wM14DxmyWZfp0PXVav9IgXqSnIS_Z=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczODiOnSc3OaB3CBM9Mc1FbHqBqi9H_lapr13O31nhXpFtvUAXSFmDmiRt_Ihb1aDVYIAOGWweTCuop8BDrIDPgHIxHRI1i8ilUHtpvyUXxvCNXNVFZI=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPRlc_E-5s6t5g95dtddd7tu97rpoL8NnuJUO0oknyAJpsqmyodxJboYnQw3T8L3mhuK2GxLQViJiJH9AaXO4mTREq9eoHsuhIwqYG5p-6m7zUPGASe=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPVVrF8wEaOACK6zc2goTqHUoadTVL_xnUPfPJTtx_G76LTKYVGLdr61CoiMletkdQQhwn3T_I9McW7gcdPR-rmh5BiadDKmmE6hv49DIo9Q7_YzHpv=w1600" }
+      ],
       "quotes": []
     },
     {
