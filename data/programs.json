@@ -81,7 +81,16 @@
       "icon": "💡",
       "color": "yellow",
       "description": "기업가 정신을 기르는 비즈쿨 수업입니다. 12월 8일·15일·29일 세 차례, 각 교실에서 3학년은 2교시, 2학년은 3교시, 1학년은 4교시에 참여합니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMuTQXIzDSctcjAiNRGb3ZuYlmFW2kmGgFBjTPrCKCpa92mxyQyCGm15UyEGRYhLEjPLuUIKZIbcBMdjFHvN_VQ1M24NSiDrDV3pJrc_DytEOldJjuH=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNpLY8jWgns96wW58OX1e9WUJr97yx1U9YrbPLCrA2z2ubAGvfcajA22gaXk6evXyySd5n4Xsw8tMSX6dOXJyb8X1lN-dk9pnRZPjJLEWr8G293t1m5=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMxy_gqYSJFCCiYY9HYx_QvtgU82T3tm8ul1jRL8qJFlIwbUQdl-QzgDDKFoAPb0xsMnUyMimbtuoE_jw53qmRzYs8rUZ_L1rvWXwWYr-vG2Cd_FCSy=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOs_cLAKGwffyARMjCMTbOGVusphI15Ayq0_vph1Hs0R1fh95odDnVYT4Cx8Nm_r7nBEHeiy-4RjtZCZhNf4hhE4yJTywp0cFSXhJwEHVLLtV7GIqjd=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczM7Pavts3FdozT82Lr-fpC8zSCx76jqzbuTD5qGu6vHBl6gpSr_UaXoxWn_0x7vS94o8vcLdM25AgmshiYtIYzP5BpBDwJPX2-n4EMSr7f3aEOeT9p1=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNw0JJJkotDDLLJHrBKOmq09wvfHs_tCTAOKEDNKHuNtWcVhfnVmMJVTi5hLoeX1I0VI1QFL5NrTiUA_L4uRn8ZIlIiT-G_DYMt0CaTR7s8dpmB4xxZ=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPxIF2d_KMHoU6GdFTBdR26t17yl_KYL_9JKxirkz_n5Uk1CHEjI99jNxP-oNioexLAYqkE4tsbjgGbjvuiaSc9xsWi8mU1jBtX9MB3jsZnfhuyRTgY=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNeHZGjgJ-SVkUPcmUiE4VxD0gkazKtsY2Llbx2ry7-QBz92M6vzoVGX3QVwfpuSeojx-rbzOF0UhoFqOJdY8rO6v55M6uG0R8LXhuGeHB9PT-OX0mh=w1600" }
+      ],
       "quotes": [],
       "survey": "12/8·15·29 비즈쿨(기업가 정신 함양)"
     },
