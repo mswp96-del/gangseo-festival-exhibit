@@ -132,7 +132,7 @@
     var gt = gradeText(p.grades);
     var gallery = p.photos.length
       ? '<div class="gallery">' + p.photos.map(function (ph, k) {
-          return '<figure><button data-k="' + k + '" aria-label="사진 ' + (k + 1) + ' 크게 보기"><img src="' + esc(ph.url) +
+          return '<figure><button' + (ph.video ? ' class="vid"' : "") + ' data-k="' + k + '" aria-label="사진 ' + (k + 1) + ' 크게 보기"><img src="' + esc(ph.url) +
             '" alt="' + esc(ph.caption || p.title + " 활동 사진 " + (k + 1)) + '" loading="lazy"></button>' +
             (ph.caption ? "<figcaption>" + esc(ph.caption) + "</figcaption>" : "") + "</figure>";
         }).join("") + "</div>"
@@ -221,10 +221,18 @@
   /* 사진 크게 보기 */
   var lbP = null, lbK = 0;
   function openLB(p, k) { lbP = p; lbK = k; $("#lb").hidden = false; document.body.style.overflow = "hidden"; drawLB(); $("#lb-x").focus(); }
-  function closeLB() { $("#lb").hidden = true; document.body.style.overflow = ""; }
+  function closeLB() { $("#lb").hidden = true; document.body.style.overflow = ""; $("#lb-vid").pause(); }
   function drawLB() {
     var ph = lbP.photos[lbK];
-    $("#lb-img").src = ph.url;
+    var vd = $("#lb-vid");
+    vd.pause();
+    if (ph.video) {
+      $("#lb-img").hidden = true; vd.hidden = false;
+      vd.poster = ph.url; vd.src = ph.url.replace(/=w\d+$/, "") + "=dv";
+    } else {
+      vd.hidden = true; vd.removeAttribute("src"); vd.load();
+      $("#lb-img").hidden = false; $("#lb-img").src = ph.url;
+    }
     $("#lb-img").alt = ph.caption || lbP.title;
     $("#lb-cap").textContent = ph.caption || "";
     $("#lb-n").textContent = (lbK + 1) + " / " + lbP.photos.length;
