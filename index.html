@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -41,12 +41,12 @@
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="사진 크게 보기">
   <div class="bar"><span id="lb-n"></span><button class="x" id="lb-x" aria-label="닫기">×</button></div>
-  <div class="stage"><img id="lb-img" alt=""></div>
+  <div class="stage"><img id="lb-img" alt=""><video id="lb-vid" controls playsinline preload="none" hidden></video></div>
   <div class="nav"><button id="lb-prev">‹ 이전</button><span class="cap" id="lb-cap"></span><button id="lb-next">다음 ›</button></div>
 </div>
 
 <script src="config.js"></script>
-<script src="data.js"></script>
-<script src="app.js"></script>
+<script src="data.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
