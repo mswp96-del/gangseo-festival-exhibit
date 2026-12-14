@@ -65,7 +65,7 @@
       var photos = splitMulti(p.photos || []).map(function (ph, k) {
         if (typeof ph === "string") ph = { url: ph, caption: caps[k] || "" };
         var url = photoUrl(ph.url);
-        return url ? { url: url, caption: String(ph.caption || "").trim() } : null;
+        return url ? { url: url, caption: String(ph.caption || "").trim(), video: ph.video === true } : null;
       }).filter(Boolean);
       var color = String(p.color || "").trim();
       if (COLORS.indexOf(color) < 0) color = COLORS[i % COLORS.length];
