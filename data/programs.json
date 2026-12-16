@@ -204,7 +204,11 @@
       "icon": "🧩",
       "color": "teal",
       "description": "5요인 성격검사로 자신의 성격 특성을 객관적으로 이해하고, 진로 선택과 학교생활 적응에 활용해 보는 시간이었습니다. 전교생이 7교시에 검사에 참여했습니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMvOhoyufZecGkDgum_LSX1CPmZ3ahwO7v6oHWVwXLaEhRNLaBfhg6cD1pvS5MNagQB5IsAm9jdZ1Cc7vjL04nQQQ12GHq2-RVqF4-xXndJbra5eEGN=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNp2bPtNG7q5dSu3XzwDs0Prnbc9JHiICW-k_8j21xcd5NcNRj-VmcpLj3WPw1RlDlraEfmmTKkcriLdQtGGL2r50x055GawWZxg822GL8uu1LXrdlY=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczP-EYkcCNoo5QoxxZa9hlkY9EAmlDVVMfgfM7HHigkiGFz4Lu1azcw131FB-fS8QkJOJu-qek1hsamWbyMejYMD7CAsbLxV7KWw2fqhnpEKkRX4rsfG=w1600" }
+      ],
       "quotes": []
     },
     {
