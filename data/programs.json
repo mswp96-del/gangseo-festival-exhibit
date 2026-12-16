@@ -217,7 +217,14 @@
       "icon": "🍲",
       "color": "orange",
       "description": "기술·가정실에서 고추장을 직접 만들고 활용해 보는 전통음식 체험입니다. 실제 조리 활동을 하며 음식과 관련된 직업 세계를 이해하고 진로를 탐색했습니다. 1학년은 1~2교시, 2학년은 3~4교시, 3학년은 5~6교시에 참여했습니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPchxpk5BjNnHvzjAb5miKdR9OTHxy7XHXhYDv6QWBAWopL5T9IyBB1d8AaJN7zJvS0PVfYKcBnAFuRh0RxSLrfibKM1Wk-MHKEBe0X-OTJi4du3wBN=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMv00KjFWFwUZjjYHcjvu-yO0kkdu0dm7RvvQjYKuXYLEfALYJHx1XniKwlGGhmJPUY3b2CbWmVsnMr9kDveZZjGj4X_KVN8_MIX-uUcgWd6nSzMAJT=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMwSI4DLwf-4q3PbUNO3bjJxH5HAWa-hoR_DHFhKkcdDvKxlvdvYNCVY3dt5nRBsaz9aegOfkBgvdXOKCqc_AUXN78e1A0ik-wPQzjhSF_u-TmfNT88=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMb_UQUHRUoh-om1A6GxDC66ocioXkJXLcT6Lvjbh_3MenTgDhLTFXi_7Ncm4b8F8qBscWRCQEchsNMsNamUV7__6CWcrV2x9x9kG9C-5uhkyWvxo6S=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPpbKXQDRs7b0ZRTFujJ6DVnIAT6AzmsFNmVAnHOed-4kVamupiRj5YOZnrLBztsajqMzZy_5eDc7D5BNncsJyzcawtUuIES73DjYzzlPu2EjcIVpSh=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczO39p1APVdKRvQ2O8fUIp1VOCxzVaGwQYE_c9GNi1QrtL04P1gRkCG57z9D88JDm_2MreDHMLaA_7kV6R31Ov0Zc7wk766V1eNQCUW7Gu8elDf_MWOH=w1600", "video": true }
+      ],
       "quotes": []
     },
     {
