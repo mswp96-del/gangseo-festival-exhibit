@@ -272,7 +272,21 @@
       "icon": "🤝",
       "color": "pink",
       "description": "학급 친구들과 함께 활동하며 서로의 관계를 돌아보고 가까워지는 관계 개선 프로그램입니다. 1학년은 1~2교시, 2학년은 3~4교시에 각 교실에서 참여했습니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOuJ9LoGedgznDGvTkG8ZZ_YCqKJ9_Q1KPpTH2LjWspQSlHrB4RTrJ7pJniU73moqkAbnToCiZLkXn2UEvO5ZjItYkGeuZysvc6Jc_hPwOezDzAviuf=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNiBZwvv7M_cQdtZF-M6GStpHDynvKxeEf_RgY58yYser90BCX4-C-PdXZVwycaCSXjOpTpXPUwC-SUrcS-jpHlCJTknmUMxV2KTP7qpzRTn5bqS6Q_=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOJQMR-iVs2ADM3Q5SIkNDNS8a5IL7DlN5FmEoIoc6BaKItMik0-ooW6VmXWBsDmvPv3eyP9IVVk6_30zZs7x8FzMgnd7bMZRNQq6vO7XvecL6D1NSJ=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczP80iHjYi69JM8KlhNQIZuX-lfJ8tyNEso2fu544MwSrpphnZ6NeoddgVuemYeh4q2BffCBy3LO4c5Gz7MRZGUIDr33wQjg4vORko_WXImIu_cgKIvu=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczN-twukQE9yp8EAmPOOYgETm9Ll7Ka54LipqQ3lljHi-on0mczt97mJ01Z_seYvpR2yF1rcqfvXe-VIYdjNFhg0ukQgBRkfwwJLBs4BlaqaT75r_kjI=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOO1eBRwFSKgJLYg__OnsDYE2Wjb6KNO_b0tqLbLlyTyoo8jAt3YttBjfeJwRuSwBe82pqtpvA8Zffvqx9TZ9mdrqZLxOZ5A2b9uIddLuBPZjed3Oej=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMzKM_iKw-vYejeloA-jJHJ-k_i-n3nPJ3wpTIIEXOXJbpBjQaL0bejf_80p7wtmj2_rCAm46zccAsBO_BxQV2dXJ3xE6HWq61japSdTkr0sAIn8ogf=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPCQxZzHv4x37nnECEa6N9qb95gz83XY0CbjFgmO2nGYs1MlmBg9VnzmWZ8gdjsy-P7_L2kh50hmB8lSfbY1lzFbg8N14Rz6XUiCuOZZyd1ktN4Pmwb=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPjFvqawok_ofk6KMUYlTfFtmqvcPHsg8SxNDYi5HLSRR7aPG2wgjDSKjgZlb5ZdqB7X-pbvw3qAGfCmN7VAXsjfKoALgZ_R1Xi2UOw8brY3JeYtZRg=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOCKw9JLs4XmMgqzRn7jpubFgWsx9-gTAbZXS1fTJIms6UZJRl3qO7FDzlc7KNAX2S6uoDIEumjx6kqqE6pdbHSyiXhIfB2_vxSOkiPYDcr_VfmcCvt=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNOOe1K0CqkRf6rrJUmwFXtXkJO-fy4ESmDGdwVZFRf7Xoyyf4sR6Cn68CS5lfE0GM3f-M-ZBZS_L8qd_D6kvOVtiMOTY7TOG2wUF_-DiuQKWi-S_pP=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOY3titBOuDRQJsHcf6LziGPOIeJ329WklnXpYBlTAtrYrerIJCo1oNXDv0QcIgOgXM-sc1e7iisdoAd05jwnCdSObK8L3wyBENOHtRBqADK24S6l62=w1600", "video": true },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPAVsRWc2NJCzmTSpYGzSTmuzDYotGLuwK5rD2NIWV3fAbtXkD59Jm9zHZy5VrWzhfK2CeyJur0GmHw0tNmBduSY-HmEsAr6Hbup3xPcu7RlDgG6S7y=w1600", "video": true }
+      ],
       "quotes": []
     },
     {
