@@ -375,6 +375,19 @@
       "quotes": []
     },
     {
+      "id": "donghaeng-bowl",
+      "title": "찾아가는 동행 그릇 만들기",
+      "dates": ["2026-12-18"],
+      "org": "",
+      "grades": [2],
+      "icon": "🏺",
+      "color": "teal",
+      "description": "2학년이 흙을 빚어 나만의 그릇을 직접 만들어 보며, 손으로 만드는 일의 즐거움과 공예 관련 직업을 만나 보았습니다.",
+      "photos": [],
+      "quotes": [],
+      "survey": "12/18 찾아가는 동행 그릇 만들기"
+    },
+    {
       "id": "career-dream",
       "survey": "12/21 진로찾아 DREAM",
       "title": "진로찾아 DREAM",
