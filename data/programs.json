@@ -382,8 +382,19 @@
       "grades": [2],
       "icon": "🏺",
       "color": "teal",
-      "description": "2학년이 흙을 빚어 나만의 그릇을 직접 만들어 보며, 손으로 만드는 일의 즐거움과 공예 관련 직업을 만나 보았습니다.",
-      "photos": [],
+      "description": "힘내봄내와 함께하는 찾아가는 동행 프로그램으로, 2학년이 2~3교시에 과학실에서 흙을 빚어 나만의 그릇을 직접 만들어 보며 손으로 만드는 일의 즐거움과 공예 관련 직업을 만나 보았습니다.",
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMOD_cbzOT4AOTvNTJmEwuw7IKkd4mMBEVbOJz-5prV-47O1tZ5TXVPm0-kZX1VgQLqGQ20BOY8xbQ1b42GyujOuUNf_RtEKS934ZYt3ZmzDVi4JIxo=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMWqIEyhV5rga8Y3k79-uj7x6fCj1c1xmmLrcghnE9A0bRpv2sMCE9YFklYqKigBi0ivUZOfJ7Z7BaKzRfSawcC9AwxgIXpKjN52mNiQsy048BtjTw7=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOWWaJc-4-e1wxCU_K0miXjocTAyvRiLARVi3gTWqJWC5mdeEvObb6BYAYl23IY7T6wXhEYhegOAz9juZRXuBdMqYdCMuUVJnFcqkahIIZfenjcJT81=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPzvO5xy6wxLEcRfv1p9vCFb7dbnnQ2oSukb3-mPyenTMJ5bbnKvV4PBDjQi3KmZw9G5HUckoZiq0ejLMRXvpcg8kJ7MjXib5JXwbo5WH05jQZtObtU=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczP1KPO5sPSu16N0F60Skixg7javXsuDUtoNUE1DK6XHGtOF8VPQyhrBWfgv4RUm6MEwcSWJsaQBFq3JtRhEcz32iVYrKVMV9BNzhJobTNBMBrHwH_FK=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOwvhsSdnGeBsX_1HLQVm_Y_juw81CFvYJkY-4PYSwn4Wjw2lioM-MmHhdScPgZb33cILgojGbj3npOjtJE6gnjVY4-MW5cLRbAKA7MphYYFJY-_HSz=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPjahlk00h8sAfmZkUj2vRFjAIjcYnNT4nqm0yB6sEOxGUJOlhnbytf3B3OwQHpA2rtjBhTe0-SsdHyqK3B20opYwThjK40jnJxBu5-CejACe-cpvdT=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNoGJzEbgfJ3cwiO667S1f-dCU3aTfC_8Pz2LlF0mSoXqmB0NXvyHoOvZqRn7Nfs7z6QaGWl7OeC0Ddw-8lfUtZbGfLXxKXirOR7ec7vAIDWC0qqeeS=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNhAJ8lPI4TAxaE9reQ-Bz3p3bnn3Imq4mo1UukpuDF4Z9sYmT11T4bHVTfUrpGTw9FDRoD0ZRA-3CnoBREW_Qqn0Lzw0H9uZuNGJvhaxpEgqv9hdTC=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczO2Vjw0p1inacyjwyDPeXiUEdKcYI994PXHUOhZ8n3fWb1qB_J6xJrdnynDuMKfvJEfupLvHkrtBQBq_UT2KoFFCGsFHVx7krXzlciHyGu5j5Nb42bF=w1600" }
+      ],
       "quotes": [],
       "survey": "12/18 찾아가는 동행 그릇 만들기"
     },
@@ -512,7 +523,7 @@
       "grades": [3],
       "icon": "🧶",
       "color": "orange",
-      "description": "가죽으로 나만의 소품을 직접 만들며 가죽공예 장인과 디자이너 같은 직업을 만나 보는 진로연계 체험입니다. 3학년이 1~2교시에 참여합니다. 신연제 이후에 열리는 프로그램입니다.",
+      "description": "가죽으로 나만의 소품을 직접 만들며 가죽공예 장인과 디자이너 같은 직업을 만나 보는 진로연계 체험입니다. 3학년이 1~2교시에 가사실에서 참여합니다. 신연제 이후에 열리는 프로그램입니다.",
       "photos": [],
       "quotes": [],
       "survey": "1/4 진로연계 가죽공예체험"
