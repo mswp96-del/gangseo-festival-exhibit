@@ -418,7 +418,16 @@
       "icon": "🌠",
       "color": "purple",
       "description": "자기이해와 진로탐색 활동을 학급별 2시간 동안 진행했습니다. 진로적성검사, 기업가정신 이해, 창업 아이템 찾기, 학과탐색, 진로장벽 가운데 학급에 맞는 차시를 골라 활동했습니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczM8hUELuEr-9vWDISVrDTwOJgXtgZ1OEOdLTavoNFlRczhO7QrH4WHN8xlJZ2HUYDBZ3SDIc_q-PHjupX1pzLQP4LnbJMHjYKlhyZgc3jsEGyTqE4Mf=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczN_Idd-06k1-DU4NYf4jo49T5zjHAWtlJFy-ur-wa1WLtg9oY7aeu2JKEYdzuZtj2b8F9qeIARzMQW3wS_RmwaF4CsZ9Q1_1tWnn1riU1g-ekKjcRiT=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPc0EFdFyo1dgoSOwzNXFDrQr8SY55fsBq65Ci3gtaU8J37FcEsl3TIA1LLhEaMbuICwIWpWqqr1_j6R0PVTnWtd3O-J53wRDSV73cDLszhjQbkVysS=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczP2ZOo175gpNKZ9Bn-XlU6c5mWE9wsJDRAOxBumUuB9yIv5mW5xFgR50dkFs1utuQHTtoyoyFeoUMXjHU0bEpWH4jrxmut05h1HrJZVCTJ3IsLt2Fm1=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczO3nukqJ_ZZRaggarjDJ6-TzZPtz0WJUceiwSkvWTKujPHb0DtLVoNlIDhmF07UNVUrlDZSwAPWzcgSKiOEVeHQrx0bpVVFduViTdqubq0VzLhjY-X2=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNvHVrcY7XScSDUBYqoOL_FSPlDAhmXNOFdvXh2wEHHJQrpjAXymyrb_xrR-Lm_WgmEWi3zqZDXIw3P2vs7pS5-CcykcD43gha06f6VKTKz9HN7hkcA=w1600", "video": true },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPYNPPgzM8RECyxUSzPt3HibrW8Gqzz4k7_KrrWZDv2xsZI8s0VTDDUz5X8vr73X_6YsEISxC3SD4h5mZFPZGqLSl5BIXuPem-rFfLmU9P_ZBGUQ7dg=w1600", "video": true },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczP6sDwdxxed4pW9k0yHnYzzrWpo-vpCbCXpNlhIROreCD1gZpgxhYwpoGzIN04OGogql7g0yBWSPNUBfsBHqRI2t14f3Mf1D_AL3dNa5qNmkuiJ3QZK=w1600", "video": true }
+      ],
       "quotes": []
     },
     {
