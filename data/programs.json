@@ -467,7 +467,19 @@
       "icon": "🧁",
       "color": "pink",
       "description": "기술·가정실에서 파티시에 직업을 직접 체험했습니다. 3학년은 2교시, 2학년은 3교시, 1학년은 4교시에 참여했습니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNgZ-7poZpAEAVvPp-W4OYxr1R35NhOU3dhjrtx_HbttIUvE_VvFTfAQ-xOZ_Ob-YdJq5OREzNw6ryv3QDKlfPuqxWEuQzNGnE7tVhC4R6fiymU61_5=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOffjnk2vXe3RbqFUotR53qlJVob4ILO3tDKdkAJiTF1qzJBReCQtoiOrEPLZsyBtagjMRUQI4tRb0iLe9Wmo7YVUnjX5ipjsbh-WXW3USTK0Yjmbo3=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMmSfG-RcsPSew7hKAy3TzF_ft-o16I_QjjB_C0V6WbrzN8D-xrsAIs84u2lm83KLIvvXvrDaBBaBXXr6lY_N831jm8k6HoVFBuMDeRzhezwF1qowmi=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczN5Fnuseu1Q7BHkQ_sqrW4tdA4vfsNjurEKTw9spuHnXvs3Mywx7-4UZUy5jVGK_OitUZMChvNmYni8t_RiYgWi8uvO1ETepYL_8H7XzsWj_FU7SvpM=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMnfNjq6rNa79f7azD4xyZ8lNAI1z04Vg2poCA79SWT6RzAT-BiH6-dlYdkzwm7wmfnvyRojr3toIO1Z7BJjp9mdX7uBqNSsl-8H4hvbIRU5TmZuXvC=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOOeS1bKvpQbjFzzzT9RHR7WjJ1zA-5TRhhFgMroevibomTYOiRYQakO70INK6M06UsS88fT88O56F9ybzA8xDeE0c2a711vLyMi68n9-jR1R3W0NSL=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOT-NKhKvvhBE6vcg-IlX0cdecVZNKrI7gp_JqhwhGa15pNtEqMl-Q6ioGHQBBA7G7-a8T8vLLvFT2cm_gJS1S2LKwfNW36zTXSRFEAdMutQfiPnBbq=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMZMciieWCOAcAZbDv7axIl2Kz2QF0qt4uKbD-F59syGA2juKC6OU6ZELWXVksyJ4JAaGrF5S8R0V0jmtPPJYG1dUmkTYhqpBHuOt55rdXBFB0AnMMs=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMykj40e7PHmPIzjjyZkkmSzcJj1Yb3rP0DLNEsyYiLS4VVMdbRCCv8s4AgEdmTN4WdN7M2K5tCetZLKOvbde71zSX-OxLY-4_Vs4o5DgSLi3McanMZ=w1600", "video": true },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOHDOO5N7MSWmwfa0FZETquL2Tgwuma-bqxB8YEBhb1gnaovuhcFA3iv7jfNoWnLbi8mJpwu-1O3u25e0EMP7SyKv2sM7wHx0g0xAy2hgOQqLbR0-Yv=w1600", "video": true },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPuepv4lXgNh4sNDTSJctPXQMPYNY748Agp-_m6uh9sEoK1OYSNvyaLfzxD5I2bNaljOJrKtpYhMfwpkPxrLSRUR3kSUCKqaS9LHm--A8K4uyIzrWqT=w1600", "video": true }
+      ],
       "quotes": []
     },
     {
