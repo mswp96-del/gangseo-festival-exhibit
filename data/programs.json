@@ -526,7 +526,12 @@
       "icon": "🎬",
       "color": "blue",
       "description": "메가박스 남춘천점에서 영화를 함께 관람하고 지역사회를 탐방하는 현장체험학습입니다. 전교생이 1~4교시 동안 참여합니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://cdn.marvel.com/content/2x/avengersdoomsday_lob_crd_03.webp", "caption": "영화 '어벤져스: 둠스데이' 공식 포스터 (출처: Marvel Studios, marvel.com)" },
+        { "url": "https://cdn.marvel.com/content/2x/doomsday_payoff_poster.webp", "caption": "영화 '어벤져스: 둠스데이' 공식 포스터 (출처: Marvel Studios, marvel.com)" },
+        { "url": "https://cdn.marvel.com/content/2x/avengersdoomsday_d23_poster_0.webp", "caption": "영화 '어벤져스: 둠스데이' 공식 포스터 (출처: Marvel Studios, marvel.com)" },
+        { "url": "https://cdn.marvel.com/content/2x/doomsday_teaser_poster.webp", "caption": "영화 '어벤져스: 둠스데이' 공식 포스터 (출처: Marvel Studios, marvel.com)" }
+      ],
       "quotes": [],
       "survey": "12/23 지역사회 탐방(영화 관람)"
     },
