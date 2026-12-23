@@ -527,10 +527,14 @@
       "color": "blue",
       "description": "메가박스 남춘천점에서 영화를 함께 관람하고 지역사회를 탐방하는 현장체험학습입니다. 전교생이 1~4교시 동안 참여합니다.",
       "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMmbU004u2fRm7pErI_NhD0sI9iv70V9pYF9tqonTw8zM6tDp55oPN3wLvPI1iswahi8-WtsSK6lZK5xzrPS0efN0SYOlu3VUHuCJI2zqHhWPonGGj4=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOfedJ6-L1q31OyDoAbRVDwcNuJb09WHykf0U9rVXLPH3xOi-tUTA1ltZzh8d6yEJs4Pf6ax-_TaSRU0DQ3xG3BFABU0iDk5oufeOOIcw2zRQ5DcWFR=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMqZA08aAMn-f9XnT4w4w2QX2L5uz62x9oPjJjFuRdwvkpySxdFpmP-gOJuzVnbTNELaKeNJrekpr5O7lEN_UnRj-Z54NA80I1_fiEnrEs7EjMH5AnG=w1600" },
         { "url": "https://cdn.marvel.com/content/2x/avengersdoomsday_lob_crd_03.webp", "caption": "영화 '어벤져스: 둠스데이' 공식 포스터 (출처: Marvel Studios, marvel.com)" },
         { "url": "https://cdn.marvel.com/content/2x/doomsday_payoff_poster.webp", "caption": "영화 '어벤져스: 둠스데이' 공식 포스터 (출처: Marvel Studios, marvel.com)" },
         { "url": "https://cdn.marvel.com/content/2x/avengersdoomsday_d23_poster_0.webp", "caption": "영화 '어벤져스: 둠스데이' 공식 포스터 (출처: Marvel Studios, marvel.com)" },
-        { "url": "https://cdn.marvel.com/content/2x/doomsday_teaser_poster.webp", "caption": "영화 '어벤져스: 둠스데이' 공식 포스터 (출처: Marvel Studios, marvel.com)" }
+        { "url": "https://cdn.marvel.com/content/2x/doomsday_teaser_poster.webp", "caption": "영화 '어벤져스: 둠스데이' 공식 포스터 (출처: Marvel Studios, marvel.com)" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczM7YAvP5vK_IOZFQVGghD4h42pFgIvtbpnvVldT5WmCrot0hBZuuZkiJcBmK51sXkdfKejuXSCCjK8-4VNsZ4f5wIkgYHWBwsfQ9AZO70FzoGjMELwQ=w1600", "video": true }
       ],
       "quotes": [],
       "survey": "12/23 지역사회 탐방(영화 관람)"
