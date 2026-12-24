@@ -578,7 +578,10 @@
       "icon": "📐",
       "color": "blue",
       "description": "공학 종이접기로 구조와 메타물질의 원리를 체험하고 공학 분야 진로를 탐색했습니다. 1학년은 TMP 구조를 만들어 하중 챌린지에 도전했고, 2·3학년은 메타 변형 구조물을 만들었습니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMeDQMiPKrVIETxdr3ix67ooLNLGyKoPxQiQ6HzYD65iS3Jrcu_4rsfBRVULlI40hcnvE604x2W14H3aUHVYmFY594mbp-M6YtqayPthrVuC28QTxJc=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczOeDRGQ5NYWWWLScdkNCidGYWzYXUdkOhC8AA4_ZvQVVTsWOqSlb6XclXXCL1pF3aGPMPkR6ANPk2R3qMWV7s4C85T6acI5cUkhagKHiF_zm5Qe4Vyr=w1600" }
+      ],
       "quotes": []
     },
     {
