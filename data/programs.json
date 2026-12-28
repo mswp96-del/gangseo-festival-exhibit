@@ -639,7 +639,15 @@
       "icon": "🌸",
       "color": "pink",
       "description": "조향의 원리를 배우고 나만의 향을 직접 만들어 보는 조향사 직업체험입니다. 2학년은 1~2교시, 1학년은 3~4교시, 3학년은 5~6교시에 참여했습니다.",
-      "photos": [],
+      "photos": [
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMSKkcheUUb3HfxHv7YMpjlhqF7DWzyK6mihpkYy6JRckcSNh867I2WOiuL8-wNaUmBcYmY5FFjgS9R4CfVFl3ulRY01vr0WvgtftPPywML0-svwvfS=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczPFYS-ltjBfuM6k1VKFxtg6scNn4jTz4NEcfKLKcnQ5nxpB-5zCPN_bF7_R_5szcQ_xdQbrjUr4V-JDiA35ahzAmVmc-BiWQaXPEBXbxsH1HYnnL04m=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczNg9WGICMrVN7mNIcYNpgR7O9amSRBQTY7lKZ8oLgUPRS96FjgPk29b7FtfIPPd5ymBeHYRzc2xndLbvy-MRC0kHx2Myq8Y0Yy4NAn6SQ8NFVhGn15C=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMakzdCGptAkyIY_W9N74RzEoq69qspb9DfbQMeWVFba9ms1Yug5Mg-HHLeweiubMT8-XRFno89olbAbaR8lVzrczfN7OcrCJBPIQrWcnjpD4a-JqOT=w1600" },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMsnIVx4VvBFAosFAqszrcG2pac-FTnegiW9Lys8Ht6lgaeHmtp7KEkb59KzS5ArGGB2J3snm7ekD7effUk29zPp34dpJAiDzvlJ_z4DrVR7rUcRCsd=w1600", "video": true },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczMmQhPPBLxikCwRj-CQWJQuvJNFBQWwJBAK2X3CsnNqrAfNKn7KhNGeHkaY7_Aeo1Qu7JczG2Rf4JaNVQTdwP-2tS2YQnUGbxbXkQ6Bch__HIGyEtVR=w1600", "video": true },
+        { "url": "https://lh3.googleusercontent.com/pw/AP1GczP40yHF0OqX0LFfpoJmATHgniYukfvkhJAiRGh6uZ4VROMMl8_krOOeXIW9M943HbuIPKImMN-H915gSIl20S8fEovqXzVh7hKXCJl3OEhdXuuGS1Xq=w1600", "video": true }
+      ],
       "quotes": []
     },
     {
